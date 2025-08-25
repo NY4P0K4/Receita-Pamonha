@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home</title>
+        <link rel="shortcut icon" href="../imagens/images.ico" type="image/x-icon">
+        <link rel="stylesheet" href="../style.css">
+        <script
+            src="https://code.jquery.com/jquery-3.3.1.js"
+            integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+            crossorigin="anonymous">
+        </script>
+        <script>
+            $(function(){
+                    $("#header").load("../Header.html");
+                    $("#footer").load("../Footer.html"); 
+                });
+        </script>
+    </head>
+
+    <div id="header"></div>
+
+    <body>
+        <main>
+            <sub>Bem-Vindo a</sub>
+            <h1>Home</h1>
+            <p class="desc">Gosta de fazer comida boa com qualidade incrivel? esse é o site para você!</p>
+            <br>
+            <h2>Veja nossas receitas:</h2>
+            <br>
+            <section id="receitas">
+                <div class="template" id="item" style="visibility: hidden;"><a href="/Home/"><button>
+                    <img class="itemimage" src="../imagens/unknown.png">
+                    <p class="itemname">N/A</p>
+                </button></a></div>
+            </section>
+        </main>
+        <script src="../receitas.js"></script>
+        <div id="footer"></div>
+    </body>
+</html>
